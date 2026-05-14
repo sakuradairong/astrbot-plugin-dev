@@ -1,0 +1,6 @@
+{
+  "name": "astrbot-plugin-dev",
+  "version": "1.0.0",
+  "description": "AstrBot plugin development skill",
+  "private": true
+}
